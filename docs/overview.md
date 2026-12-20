@@ -11,3 +11,7 @@ We want to compare protected and unprotected builds of the same workload. First 
 The project is still in development. This repository is home to public documentation and evaluation notes.
 
 [Back to HellLab](../README.md) · [Trial #003](trial-003.md)
+
+## Current research context
+
+The MAX 8.8 historical evaluation also covers offline trust and authenticated release distribution. See [benchmark evidence](benchmarks.md), [research roadmap](roadmap.md) and [collaboration](partnerships.md). The original Trial #003 remains an evaluation plan, not a completed independent assessment.
