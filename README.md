@@ -28,6 +28,12 @@ The organization profile documents MAX 8.8 local qualification: 20 rebuilt fixtu
 - [Roadmap](https://github.com/HellLabHQ/HellLab/issues/1)
 - [Organization research snapshot](https://github.com/HellLabHQ)
 
+- [Research roadmap](docs/roadmap.md)
+- [Benchmark evidence](docs/benchmarks.md)
+- [Public changelog](CHANGELOG.md)
+- [Security policy](SECURITY.md)
+- [Research partnerships](docs/partnerships.md)
+
 ## Collaboration
 
 We welcome independent researchers, software developers and prospective evaluation partners. Share workload requirements, acceptable overhead or feedback on the evaluation methodology through [GitHub issues](https://github.com/HellLabHQ/HellLab/issues/new/choose). Do not post confidential information publicly.
